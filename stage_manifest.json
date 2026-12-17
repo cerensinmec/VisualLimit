@@ -1,0 +1,734 @@
+[
+  {
+    "section": 1,
+    "title": "Çalışma ortamı ve proje paketinin kurulumu",
+    "path": "src/setup/01_package_setup.py",
+    "notebook_cells": [
+      2
+    ]
+  },
+  {
+    "section": 2,
+    "title": "Proje yolları",
+    "path": "src/setup/02_project_paths.py",
+    "notebook_cells": [
+      4
+    ]
+  },
+  {
+    "section": 3,
+    "title": "Bağımlılıklar ve rastgelelik",
+    "path": "src/setup/03_environment.py",
+    "notebook_cells": [
+      6
+    ]
+  },
+  {
+    "section": 4,
+    "title": "Kaynak depo",
+    "path": "src/setup/04_source_repository.py",
+    "notebook_cells": [
+      8
+    ]
+  },
+  {
+    "section": 5,
+    "title": "Ham deney dosyaları",
+    "path": "src/data/05_raw_experiments.py",
+    "notebook_cells": [
+      10
+    ]
+  },
+  {
+    "section": 6,
+    "title": "Veri seti envanteri",
+    "path": "src/data/06_dataset_inventory.py",
+    "notebook_cells": [
+      12
+    ]
+  },
+  {
+    "section": 7,
+    "title": "Deney seçimi",
+    "path": "src/data/07_experiment_selection.py",
+    "notebook_cells": [
+      14
+    ]
+  },
+  {
+    "section": 8,
+    "title": "Örnek veri şeması",
+    "path": "src/data/08_sample_schema.py",
+    "notebook_cells": [
+      16
+    ]
+  },
+  {
+    "section": 9,
+    "title": "Deney özeti",
+    "path": "src/data/09_experiment_summary.py",
+    "notebook_cells": [
+      18
+    ]
+  },
+  {
+    "section": 10,
+    "title": "Deney yapılandırması",
+    "path": "src/data/10_experiment_config.py",
+    "notebook_cells": [
+      20
+    ]
+  },
+  {
+    "section": 11,
+    "title": "İnsan verilerini birleştirme",
+    "path": "src/data/11_merge_human_data.py",
+    "notebook_cells": [
+      22
+    ]
+  },
+  {
+    "section": 12,
+    "title": "Veri kalite kontrolü",
+    "path": "src/data/12_quality_checks.py",
+    "notebook_cells": [
+      24
+    ]
+  },
+  {
+    "section": 13,
+    "title": "Doğru yanıt tanımı",
+    "path": "src/data/13_correctness.py",
+    "notebook_cells": [
+      26
+    ]
+  },
+  {
+    "section": 14,
+    "title": "İnsan verilerini kaydetme",
+    "path": "src/data/14_save_human_data.py",
+    "notebook_cells": [
+      28
+    ]
+  },
+  {
+    "section": 15,
+    "title": "Görüntü kaynakları",
+    "path": "src/data/15_image_sources.py",
+    "notebook_cells": [
+      30
+    ]
+  },
+  {
+    "section": 16,
+    "title": "İndirme kodlarını inceleme",
+    "path": "src/data/16_inspect_downloads.py",
+    "notebook_cells": [
+      32
+    ]
+  },
+  {
+    "section": 17,
+    "title": "Görüntü sayıları",
+    "path": "src/data/17_image_counts.py",
+    "notebook_cells": [
+      34
+    ]
+  },
+  {
+    "section": 18,
+    "title": "İndirme yardımcıları",
+    "path": "src/data/18_download_helpers.py",
+    "notebook_cells": [
+      36
+    ]
+  },
+  {
+    "section": 19,
+    "title": "Kontrast arşivi",
+    "path": "src/data/19_contrast_archive.py",
+    "notebook_cells": [
+      38
+    ]
+  },
+  {
+    "section": 20,
+    "title": "Arşiv inceleme",
+    "path": "src/data/20_inspect_archive.py",
+    "notebook_cells": [
+      40
+    ]
+  },
+  {
+    "section": 21,
+    "title": "Arşiv çıkarma",
+    "path": "src/data/21_extract_archive.py",
+    "notebook_cells": [
+      42
+    ]
+  },
+  {
+    "section": 22,
+    "title": "Görüntü metadata",
+    "path": "src/data/22_image_metadata.py",
+    "notebook_cells": [
+      44
+    ]
+  },
+  {
+    "section": 23,
+    "title": "Kontrast koşulları",
+    "path": "src/data/23_contrast_conditions.py",
+    "notebook_cells": [
+      46
+    ]
+  },
+  {
+    "section": 24,
+    "title": "Arşiv hazırlığı",
+    "path": "src/data/24_prepare_archives.py",
+    "notebook_cells": [
+      48
+    ]
+  },
+  {
+    "section": 25,
+    "title": "Eşleştirme doğrulaması",
+    "path": "src/data/25_validate_matching.py",
+    "notebook_cells": [
+      50
+    ]
+  },
+  {
+    "section": 26,
+    "title": "Görüntü doğrulama",
+    "path": "src/data/26_validate_images.py",
+    "notebook_cells": [
+      52
+    ]
+  },
+  {
+    "section": 27,
+    "title": "İnsan–görüntü birleştirme",
+    "path": "src/data/27_merge_human_images.py",
+    "notebook_cells": [
+      54,
+      55
+    ]
+  },
+  {
+    "section": 28,
+    "title": "İşlenmiş tablolar",
+    "path": "src/data/28_processed_tables.py",
+    "notebook_cells": [
+      57
+    ]
+  },
+  {
+    "section": 29,
+    "title": "EDA ortamı",
+    "path": "src/human_analysis/29_eda_setup.py",
+    "notebook_cells": [
+      59,
+      60
+    ]
+  },
+  {
+    "section": 30,
+    "title": "Veri dağılımı",
+    "path": "src/human_analysis/30_data_distribution.py",
+    "notebook_cells": [
+      62,
+      63,
+      64,
+      65
+    ]
+  },
+  {
+    "section": 31,
+    "title": "İnsan performansı",
+    "path": "src/human_analysis/31_human_performance.py",
+    "notebook_cells": [
+      67,
+      68,
+      69,
+      70
+    ]
+  },
+  {
+    "section": 32,
+    "title": "Bozulma koşulları",
+    "path": "src/human_analysis/32_distortion_conditions.py",
+    "notebook_cells": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ]
+  },
+  {
+    "section": 33,
+    "title": "Kategori performansı",
+    "path": "src/human_analysis/33_category_performance.py",
+    "notebook_cells": [
+      79,
+      80,
+      81,
+      82,
+      83
+    ]
+  },
+  {
+    "section": 34,
+    "title": "Tepki süresi",
+    "path": "src/human_analysis/34_reaction_time.py",
+    "notebook_cells": [
+      85,
+      86,
+      87,
+      88,
+      89
+    ]
+  },
+  {
+    "section": 35,
+    "title": "Hız–doğruluk",
+    "path": "src/human_analysis/35_speed_accuracy.py",
+    "notebook_cells": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ]
+  },
+  {
+    "section": 36,
+    "title": "Katılımcı analizi",
+    "path": "src/human_analysis/36_participant_analysis.py",
+    "notebook_cells": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ]
+  },
+  {
+    "section": 37,
+    "title": "Hata ve karışıklık matrisi",
+    "path": "src/human_analysis/37_confusion_matrix.py",
+    "notebook_cells": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ]
+  },
+  {
+    "section": 38,
+    "title": "Görüntü zorluğu",
+    "path": "src/human_analysis/38_image_difficulty.py",
+    "notebook_cells": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ]
+  },
+  {
+    "section": 39,
+    "title": "Keşifsel istatistik",
+    "path": "src/human_analysis/39_exploratory_statistics.py",
+    "notebook_cells": [
+      139
+    ]
+  },
+  {
+    "section": 40,
+    "title": "EDA doğrulama",
+    "path": "src/human_analysis/40_eda_validation.py",
+    "notebook_cells": [
+      141
+    ]
+  },
+  {
+    "section": 41,
+    "title": "Görüntü işleme ortamı",
+    "path": "src/features/41_image_processing.py",
+    "notebook_cells": [
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      150,
+      151,
+      152,
+      153
+    ]
+  },
+  {
+    "section": 42,
+    "title": "Piksel özellikleri",
+    "path": "src/features/42_pixel_features.py",
+    "notebook_cells": [
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
+  },
+  {
+    "section": 43,
+    "title": "Piksel istatistikleri",
+    "path": "src/features/43_pixel_statistics.py",
+    "notebook_cells": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171
+    ]
+  },
+  {
+    "section": 44,
+    "title": "Piksel görselleştirme",
+    "path": "src/features/44_pixel_visualization.py",
+    "notebook_cells": [
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ]
+  },
+  {
+    "section": 45,
+    "title": "Mekânsal özellikler",
+    "path": "src/features/45_spatial_features.py",
+    "notebook_cells": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191
+    ]
+  },
+  {
+    "section": 46,
+    "title": "Mekânsal istatistikler",
+    "path": "src/features/46_spatial_statistics.py",
+    "notebook_cells": [
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207
+    ]
+  },
+  {
+    "section": 47,
+    "title": "Mekânsal görselleştirme",
+    "path": "src/features/47_spatial_visualization.py",
+    "notebook_cells": [
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224
+    ]
+  },
+  {
+    "section": 48,
+    "title": "Spektral özellikler",
+    "path": "src/features/48_spectral_features.py",
+    "notebook_cells": [
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235
+    ]
+  },
+  {
+    "section": 49,
+    "title": "Spektral istatistikler",
+    "path": "src/features/49_spectral_statistics.py",
+    "notebook_cells": [
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257
+    ]
+  },
+  {
+    "section": 50,
+    "title": "Yöntemsel Denetim ve Doğrulama",
+    "path": "experiments/methodological_audit/50_methodological_audit.py",
+    "notebook_cells": [
+      260,
+      262,
+      264,
+      266,
+      268,
+      270
+    ]
+  },
+  {
+    "section": 51,
+    "title": "Spektral Özelliklerin Görselleştirilmesi",
+    "path": "src/features/51_spectral_visualization.py",
+    "notebook_cells": [
+      272,
+      274,
+      276,
+      278,
+      280,
+      282
+    ]
+  },
+  {
+    "section": 52,
+    "title": "Yapay Zekâ Modellerinin Görsel Tanıma Performansı",
+    "path": "experiments/model_evaluation/52_model_evaluation.py",
+    "notebook_cells": [
+      284,
+      286,
+      288,
+      290,
+      292,
+      294,
+      296,
+      298,
+      300,
+      302
+    ]
+  },
+  {
+    "section": 53,
+    "title": "İnsan ve Yapay Zekâ Performansının Karşılaştırılması",
+    "path": "experiments/model_evaluation/53_human_ai_comparison.py",
+    "notebook_cells": [
+      304
+    ]
+  },
+  {
+    "section": 54,
+    "title": "Deneysel Geçerlilik ve Veri Bütünlüğü Denetimi",
+    "path": "experiments/model_evaluation/54_experimental_validity.py",
+    "notebook_cells": [
+      306
+    ]
+  },
+  {
+    "section": 55,
+    "title": "Bağımsız Model Doğrulaması ve Ön İşleme Duyarlılığı",
+    "path": "experiments/model_evaluation/55_independent_validation.py",
+    "notebook_cells": [
+      308
+    ]
+  },
+  {
+    "section": 56,
+    "title": "Kategori Eşleştirme Duyarlılık Analizi",
+    "path": "experiments/model_evaluation/56_mapping_sensitivity.py",
+    "notebook_cells": [
+      310
+    ]
+  },
+  {
+    "section": 57,
+    "title": "Bağımsız Metrik Doğrulaması ve İnsan–AI Hata Analizi",
+    "path": "experiments/model_evaluation/57_metric_validation.py",
+    "notebook_cells": [
+      312,
+      313
+    ]
+  },
+  {
+    "section": 58,
+    "title": "Sistematik Kategori Yanlılığı ve Dengelenmiş Eşleştirme",
+    "path": "experiments/optimization/58_balanced_mapping.py",
+    "notebook_cells": [
+      315
+    ]
+  },
+  {
+    "section": 59,
+    "title": "Düzenlileştirilmiş Adaptif Kategori Kalibrasyonu",
+    "path": "experiments/optimization/59_adaptive_calibration.py",
+    "notebook_cells": [
+      317
+    ]
+  },
+  {
+    "section": 60,
+    "title": "Yanlılık Duyarlı Kategori Optimizasyonu",
+    "path": "experiments/optimization/60_bias_optimization.py",
+    "notebook_cells": [
+      319
+    ]
+  },
+  {
+    "section": 61,
+    "title": "Frekans Bantlarının Ablasyon Analizi",
+    "path": "experiments/optimization/61_frequency_ablation.py",
+    "notebook_cells": [
+      321
+    ]
+  },
+  {
+    "section": 62,
+    "title": "Adaptif Spektral Optimizasyon (ASO)",
+    "path": "experiments/optimization/62_adaptive_spectral_optimization.py",
+    "notebook_cells": [
+      323
+    ]
+  },
+  {
+    "section": 63,
+    "title": "Hibrit Yöntem ve Nihai Test Değerlendirmesi",
+    "path": "experiments/optimization/63_hybrid_evaluation.py",
+    "notebook_cells": [
+      325
+    ]
+  },
+  {
+    "section": 64,
+    "title": "Psikometrik Eğriler ve Algısal Dayanıklılık Analizi",
+    "path": "experiments/validation/64_psychometric_analysis.py",
+    "notebook_cells": [
+      327
+    ]
+  },
+  {
+    "section": 65,
+    "title": "Bootstrap Güven Aralıkları ve İstatistiksel Değerlendirme",
+    "path": "experiments/validation/65_bootstrap_analysis.py",
+    "notebook_cells": [
+      329
+    ]
+  },
+  {
+    "section": 66,
+    "title": "Rastgele Tohum Duyarlılığı ve Tekrarlanabilirlik",
+    "path": "experiments/validation/66_seed_evaluation.py",
+    "notebook_cells": [
+      331,
+      332
+    ]
+  },
+  {
+    "section": 67,
+    "title": "Adaptif Filtre Seçicisinin Öğrenme Eğrileri",
+    "path": "experiments/validation/67_learning_curves.py",
+    "notebook_cells": [
+      335
+    ]
+  },
+  {
+    "section": 68,
+    "title": "Görsel Başarısızlık Analizi",
+    "path": "experiments/validation/68_visual_failure_analysis.py",
+    "notebook_cells": [
+      338
+    ]
+  },
+  {
+    "section": 71,
+    "title": "VisualLimit — İnteraktif Deney Laboratuvarı",
+    "path": "demo/71_interactive_lab.py",
+    "notebook_cells": [
+      343,
+      344,
+      345,
+      346
+    ]
+  }
+]
