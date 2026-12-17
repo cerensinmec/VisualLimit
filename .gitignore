@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+*.zip
+*.tar.gz
+*.joblib
+*.parquet
+*.pth
+*.pt
+notebooks/VisualLimit_original.ipynb
